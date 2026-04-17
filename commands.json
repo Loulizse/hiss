@@ -1,0 +1,123 @@
+{
+    "commands": [
+        {
+            "name": "摸摸",
+            "patterns": [
+                "摸摸",
+                "摸头"
+            ],
+            "match_type": "exact",
+            "reply_text": [
+                "摸摸头~",
+                "蹭蹭~",
+                "好乖~"
+            ],
+            "random_reply": true,
+            "images": [
+                "touch1.jpg",
+                "touch2.jpg"
+            ],
+            "with_at": true,
+            "friendly": true
+        },
+        {
+            "name": "打",
+            "patterns": [
+                "打",
+                "揍",
+                "攻击"
+            ],
+            "match_type": "exact",
+            "reply_text": [
+                "揍扁你喵!",
+                "给你两拳!",
+                "吃我一拳!"
+            ],
+            "images": [
+                "hit.jpg",
+                "hit.gif"
+            ],
+            "random_reply": true,
+            "with_at": true,
+            "friendly": false
+        },
+        {
+            "name": "肘击",
+            "patterns": [
+                "肘击",
+                "肘"
+            ],
+            "match_type": "exact",
+            "reply_text": [
+                "肘你喵!",
+                "给你两肘!",
+                "吃我一肘!",
+                "man！"
+            ],
+            "images": [
+                "zhouji.jpg"
+            ],
+            "random_reply": true,
+            "with_at": true,
+            "friendly": false
+        },
+        {
+            "name": "绑架",
+            "patterns": [
+                "绑走",
+                "绑架",
+                "抓走"
+            ],
+            "match_type": "exact",
+            "reply_text": [
+                "拖进小树林喵!",
+                "给你抓走!",
+                "关小黑屋喵!",
+                "抓走喵!"
+            ],
+            "images": [
+                "bangjia.jpg",
+                "bangjia2.jpg"
+            ],
+            "random_reply": true,
+            "with_at": true,
+            "friendly": false
+        },
+        {
+            "name": "略略略",
+            "patterns": [
+                "嘲讽"
+            ],
+            "match_type": "exact",
+            "reply_text": [
+                "略略略!",
+                "杂鱼~杂鱼~",
+                "小杂鱼喵！"
+            ],
+            "images": [
+                "lue.jpg",
+                "zayu.jpg"
+            ],
+            "with_at": true,
+            "friendly": false
+        },
+        {
+            "name": "变",
+            "patterns": [
+                "变",
+                "变成猫娘"
+            ],
+            "match_type": "exact",
+            "reply_text": [
+                "变变变~",
+                "变猫娘喵!",
+                "变成一只小可爱了喵~"
+            ],
+            "images": [
+                "cut.jpg"
+            ],
+            "with_at": true,
+            "friendly": false
+        }
+    ]
+}

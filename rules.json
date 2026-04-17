@@ -1,0 +1,285 @@
+{
+    "rules": [
+        {
+            "name": "哈！",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "哈！",
+            "reply_text": "哈！",
+            "reply_with_at": true,
+            "image_path": "hiss.jpg"
+        },
+        {
+            "name": "哈基米",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "哈基米南北绿豆",
+            "reply_text": "哦马吉里曼波\n哈压库椰果奶龙\n大踏步大步由他由他！",
+            "reply_with_at": false
+        },
+        {
+            "name": "旧的呢",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "旧的呢",
+            "reply_text": "旧的上转转回收了喵~",
+            "reply_with_at": false
+        },
+        {
+            "name": "test",
+            "trigger_mode": "at",
+            "match_type": "regex",
+            "patterns": "t",
+            "reply_text": "还活着喵",
+            "reply_with_at": false
+        },
+        {
+            "name": "qw",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "qw",
+            "reply_text": "qw",
+            "reply_with_at": false
+        },
+        {
+            "name": "小猫",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "(摸摸|小猫|贴贴)",
+            "reply_text": "喵~",
+            "reply_with_at": false,
+            "image_path": "1.gif"
+        },
+        {
+            "name": "何意味",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "何意味",
+            "reply_text": "何意味喵？",
+            "reply_with_at": false
+        },
+        {
+            "name": "嗯呢",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "嗯呢",
+            "reply_text": "嗯呢",
+            "reply_with_at": false
+        },
+        {
+            "name": "睡觉",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "睡觉",
+            "reply_text": [
+                "晚安喵~ 愿你梦里有个软软的云朵床~",
+                "星星都睡了，你也该睡啦，晚安好梦✨~",
+                "把今天的疲惫都丢掉，睡个甜甜的觉吧🌙~",
+                "月亮替我给你一个抱抱，晚安宝贝~",
+                "闭上眼睛，我在你梦里放了一颗糖🍬~",
+                "夜风轻轻，愿你一夜无梦到天明~",
+                "晚安，明天又是元气满满的一天哦~"
+            ],
+            "random_reply": true,
+            "reply_with_at": true
+        },
+        {
+            "name": "可爱捏",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "可爱捏",
+            "reply_text": "哈~",
+            "reply_with_at": true,
+            "image_path": "cute.jpg"
+        },
+        {
+            "name": "关机",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "关机",
+            "reply_text": "就不关，哈！",
+            "reply_with_at": true,
+            "image_path": "hiss.jpg"
+        },
+        {
+            "name": "神了",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "神了",
+            "reply_text": "神在哪喵",
+            "reply_with_at": false
+        },
+        {
+            "name": "拉了",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "拉了",
+            "reply_text": "拉在哪喵",
+            "reply_with_at": false
+        },
+        {
+            "name": "豪猫",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "(好猫|豪猫)",
+            "reply_text": "喵~",
+            "reply_with_at": true,
+            "image_path": "1.gif"
+        },
+        {
+            "name": "达斯",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "(达斯|打死|耄耋|凑猫|坏猫)",
+            "reply_text": "哈！",
+            "reply_with_at": true,
+            "image_path": "hiss.jpg"
+        },
+        {
+            "name": "问候",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "(早上好|晚上好|中午好|上午好|晚安|午安)",
+            "reply_type": "greeting",
+            "reply_with_at": false
+        },
+        {
+            "name": "问候",
+            "trigger_mode": "at",
+            "match_type": "regex",
+            "patterns": "(早上好|晚上好|中午好|上午好|晚安|午安)",
+            "reply_type": "greeting",
+            "reply_with_at": false
+        },
+        {
+            "name": "几点",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "几点",
+            "reply_type": "time",
+            "reply_with_at": false
+        },
+        {
+            "name": "随机回复示例",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "test",
+            "reply_text": [
+                "第一条回复",
+                "第二条回复",
+                "第三条喵~"
+            ],
+            "random_reply": true,
+            "reply_with_at": false
+        },
+        {
+            "name": "需要@的规则",
+            "trigger_mode": "at",
+            "match_type": "regex",
+            "patterns": "哈气|笨",
+            "reply_text": "哈！",
+            "reply_with_at": true
+        },
+        {
+            "name": "摸摸",
+            "trigger_mode": "at",
+            "match_type": "regex",
+            "patterns": "(摸摸|摸头|贴贴|抱抱|哈~)",
+            "reply_text": "喵~",
+            "reply_with_at": true,
+            "image_path": "ccute.jpg"
+        },
+        {
+            "name": "looklook",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "(看我|发现了)",
+            "reply_text": "让我康康！",
+            "reply_with_at": false
+        },
+        {
+            "name": "并非",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "并非",
+            "reply_text": [
+                "我也这样觉得喵",
+                "并非喵！",
+                "确实喵"
+            ],
+            "random_reply": true,
+            "reply_with_at": false
+        },
+        {
+            "name": "确实",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "(确实|的确|真的|没错|雀食)",
+            "reply_text": [
+                "我也这样觉得喵",
+                "确实喵",
+                "没错喵",
+                "的确喵",
+                "雀食喵",
+                "说的有道理喵"
+            ],
+            "random_reply": true,
+            "reply_with_at": false
+        },
+        {
+            "name": "666",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "(666)",
+            "reply_text": "666",
+            "reply_with_at": false
+        },
+        {
+            "name": "gugu",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "(咕咕嘎嘎|咕咕|嘎嘎)",
+            "reply_text": "咕咕嘎嘎!",
+            "reply_with_at": false,
+            "image_path": "gugu.jpg"
+        },
+        {
+            "name": "哈基米",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "(哈基米)",
+            "reply_text": "南北绿豆",
+            "reply_with_at": false
+        },
+        {
+            "name": "入机",
+            "trigger_mode": "at",
+            "match_type": "regex",
+            "patterns": "(入机|人机|转人工)",
+            "reply_text": "就不转人工，哈！",
+            "reply_with_at": true,
+            "image_path": "hiss.jpg"
+        },
+        {
+            "name": "支持",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": "(支持|智齿)",
+            "reply_text": "我也智齿喵",
+            "reply_with_at": false
+        },
+        {
+            "name": "auto_30",
+            "trigger_mode": "auto",
+            "match_type": "regex",
+            "patterns": [
+                "你好"
+            ],
+            "reply_type": "text",
+            "reply_text": "你好喵",
+            "random_reply": false,
+            "reply_with_at": false,
+            "image_path": null
+        }
+    ]
+}

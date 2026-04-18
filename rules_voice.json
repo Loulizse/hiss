@@ -1,47 +1,59 @@
 {
-    "rules": [
-        {
-            "name": "原色",
-            "trigger_mode": "auto",
-            "match_type": "regex",
-            "patterns": "(听原色|放原色)",
-            "reply_text": "原色喵！",
-            "reply_with_at": false,
-            "audio_path": "yuanse.mp3"
-        },
-        {
-            "name": "连携",
-            "trigger_mode": "auto",
-            "match_type": "regex",
-            "patterns": "(连携技|进入连携)",
-            "reply_text": "我必须马上进入连携喵！",
-            "reply_with_at": false,
-            "audio_path": "lianxie.mp3"
-        },
-        {
-            "name": "被骗了",
-            "trigger_mode": "auto",
-            "match_type": "regex",
-            "patterns": "被骗了",
-            "audio_path": "pianle.mp3"
-        },
-        {
-            "name": "牢大/man",
-            "trigger_mode": "auto",
-            "patterns": "(牢大|man|科比)",
-            "audio_path": "man.mp3"
-        },
-        {
-            "name": "manba",
-            "trigger_mode": "auto",
-            "patterns": "想你了",
-            "audio_path": "manba.mp3"
-        },
-        {
-            "name": "坠机",
-            "trigger_mode": "auto",
-            "patterns": "坠机",
-            "audio_path": "zhuiji.mp3"
-        }
-    ]
+  "rules": [
+    {
+      "name": "原色",
+      "trigger_mode": "auto",
+      "match_type": "regex",
+      "patterns": "(听原色|放原色)",
+      "reply_text": "原色喵！",
+      "reply_with_at": false,
+      "audio_path": "yuanse.mp3"
+    },
+    {
+      "name": "连携",
+      "trigger_mode": "auto",
+      "match_type": "regex",
+      "patterns": "(连携技|进入连携)",
+      "reply_text": "我必须马上进入连携喵！",
+      "reply_with_at": false,
+      "audio_path": "lianxie.mp3"
+    },
+    {
+      "name": "被骗了",
+      "trigger_mode": "auto",
+      "match_type": "regex",
+      "patterns": "被骗了",
+      "audio_path": "pianle.mp3"
+    },
+    {
+      "name": "牢大/man",
+      "trigger_mode": "auto",
+      "patterns": "(牢大|man|科比)",
+      "audio_path": "man.mp3"
+    },
+    {
+      "name": "manba",
+      "trigger_mode": "auto",
+      "patterns": "想你了",
+      "audio_path": "manba.mp3"
+    },
+    {
+      "name": "坠机",
+      "trigger_mode": "auto",
+      "patterns": "坠机",
+      "audio_path": "zhuiji.mp3"
+    },
+    {
+      "name": "咕咕嘎嘎",
+      "trigger_mode": "auto",
+      "patterns": "咕咕嘎嘎",
+      "audio_path": "gugugaga.mp3"
+    },
+    {
+      "name": "赤石",
+      "trigger_mode": "auto",
+      "patterns": "赤石",
+      "audio_path": "chishi.mp3"
+    }
+  ]
 }
